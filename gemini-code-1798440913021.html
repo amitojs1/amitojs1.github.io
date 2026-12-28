@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Amitoj Singh — Engineering Physics Co-op Student at the University of Alberta. Portfolio of projects, research, coursework, and technical leadership."
+  />
+  <title>Amitoj Singh | Engineering Physics Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#top" class="nav-brand">amitoj<span>.singh</span></a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#coursework">Coursework</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" id="themeIcon">☾</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Seeking Summer 2027 Engineering Co-op (4 or 8 Months)
+        </div>
+        <h1>Amitoj Singh</h1>
+        <p class="hero-subtitle">
+          Engineering Physics Co-op Student at the
+          <strong>University of Alberta</strong>.
+        </p>
+        <p class="hero-bio">
+          <!-- TODO: Tailor this bio to your primary technical focus (e.g., optics/photonics, embedded systems, experimental physics, scientific computing) -->
+          Second-year undergraduate bridging applied physics, electrical engineering,
+          and scientific computing. Experienced in experimental physics, undergraduate
+          research, technical outreach displays, and campus leadership.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <!-- Add assets/resume.pdf to enable the resume button -->
+          <a href="assets/resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">
+            Resume (PDF)
+          </a>
+          <a href="https://github.com/amitojs1" class="btn btn-ghost" target="_blank" rel="noopener">
+            GitHub ↗
+          </a>
+          <!-- TODO: Replace with your LinkedIn URL -->
+          <a href="https://linkedin.com/in/YOUR-LINKEDIN" class="btn btn-ghost" target="_blank" rel="noopener">
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about" class="section container">
+      <h2 class="section-title">About &amp; Education</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am pursuing a <strong>BSc in Engineering Physics (Co-op)</strong> in the
+            Faculty of Engineering at the University of Alberta in Edmonton, AB. My
+            degree combines rigorous theoretical and experimental physics with
+            electrical circuits, numerical programming, and engineering design.
+          </p>
+          <p>
+            Outside the classroom, I participate in undergraduate engineering research,
+            help coordinate interactive physics demonstrations for the Engineering
+            Physics Club during GEER Week, and serve as a Resident Assistant in
+            Thelma Chalifoux Hall.
+          </p>
+        </div>
+
+        <aside class="edu-card">
+          <span class="mono-label">Education</span>
+          <h3>University of Alberta</h3>
+          <p class="edu-degree">BSc in Engineering Physics — Co-op Program</p>
+          <!-- TODO: Confirm expected graduation year (typically 2030 for 5-year co-op starting Fall 2025) -->
+          <p class="edu-meta">Edmonton, AB · Sept 2025 – Apr 2030 (Expected)</p>
+          <ul class="edu-highlights">
+            <li>Dean's Research Awards Participant (Fall 2026)</li>
+            <li>ENGG 299 Co-op Readiness Completed</li>
+            <!-- TODO: Add GPA or scholarships if desired -->
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience & Student Teams -->
+    <section id="experience" class="section container">
+      <h2 class="section-title">Experience &amp; Leadership</h2>
+
+      <div class="timeline">
+        <!-- Item 1: Dean's Research Awards -->
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="mono-label">Fall 2026</span>
+            <span class="location">Edmonton, AB</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Undergraduate Researcher — Dean's Research Awards</h3>
+            <p class="org">University of Alberta, Faculty of Engineering</p>
+            <ul>
+              <!-- TODO: Replace with your exact DRA project title, supervisor, and technical outcomes -->
+              <li>
+                Conducted undergraduate engineering research under faculty mentorship
+                as part of the Faculty of Engineering Dean's Research Awards program.
+              </li>
+              <li>
+                [Add specific tools, simulations, experimental setup, or quantitative results here.]
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item 2: Engineering Physics Club -->
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="mono-label">2026 – Present</span>
+            <span class="location">Edmonton, AB</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Technical Display Coordinator — GEER Week 84</h3>
+            <p class="org">University of Alberta Engineering Physics Club</p>
+            <ul>
+              <li>
+                Co-coordinated technical demonstrations for the Engineering Students'
+                Society (ESS) GEER Week 84 showcase, authoring safety, guest-interaction,
+                and accessibility protocols.
+              </li>
+              <li>
+                Designed interactive physics stations covering ionizing radiation detection
+                (cloud chamber), optical dispersion with lenses and prisms, and total internal
+                reflection via plastic optical fibers.
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item 3: Student Design Team Placeholder (AlbertaSat / iGEM) -->
+        <!-- TODO: Confirm active role on AlbertaSat (Ex-Alta 3) and/or UAlberta iGEM 2026 Dry Lab, or remove if only observing -->
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="mono-label">2026 – Present</span>
+            <span class="location">Edmonton, AB</span>
+          </div>
+          <div class="timeline-body">
+            <h3>[Subteam Member — AlbertaSat / UAlberta iGEM]</h3>
+            <p class="org">University of Alberta Student Design Team</p>
+            <ul>
+              <li>
+                [Replace with your specific contributions to Ex-Alta 3 CubeSat subsystems
+                (e.g., DFGM, Iris optics, ADCS, Embedded/Software) or iGEM 2026 Dry Lab modeling.]
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Item 4: Resident Assistant -->
+        <article class="timeline-item">
+          <div class="timeline-meta">
+            <span class="mono-label">Sept 2026 – Present</span>
+            <span class="location">Edmonton, AB</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Resident Assistant (RA) — Thelma Chalifoux Hall</h3>
+            <p class="org">University of Alberta Residence Services</p>
+            <ul>
+              <li>
+                Support a community of first-year residents on Chali Floor 5A/B through
+                weekly communications, floor programming, academic resource referrals, and
+                on-call duty shifts.
+              </li>
+              <li>
+                Mediate resident concerns using restorative, objective conflict-resolution
+                practices and structured incident documentation.
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="card-grid">
+        <!-- Project 1 -->
+        <article class="card">
+          <div class="card-header">
+            <span class="mono-label">Optics &amp; Photonics</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>Fiber-Optic Morse Code &amp; Dispersion Demo</h3>
+          <p>
+            Interactive optical communication and wave-optics demonstration built for
+            GEER Week 84. Illustrates total internal reflection in bent plastic optical
+            fibers, white-light dispersion through prisms, and simple optical Morse
+            code signal transmission.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Fiber Optics</span>
+            <span class="tag">Geometrical Optics</span>
+            <span class="tag">Technical Outreach</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <div class="card-header">
+            <span class="mono-label">Experimental Physics</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>Cloud Chamber Particle Detector Display</h3>
+          <p>
+            Supersaturated vapor cloud chamber showcase designed to visualize real-time
+            ionizing particle tracks as condensed droplet trails, paired with accessible,
+            safety-controlled public demonstrations explaining track signatures.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Particle Physics</span>
+            <span class="tag">Thermodynamics</span>
+            <span class="tag">Instrumentation</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <div class="card-header">
+            <span class="mono-label">Lab Analysis · PHYS 292A</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>Permanent Magnet Field Characterization</h3>
+          <p>
+            Experimental data acquisition and analysis of permanent magnet fields in
+            PHYS 292A (Experimental Physics for Engineers), combining sensor logging,
+            uncertainty propagation, and curve fitting.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Data Acquisition</span>
+            <span class="tag">Error Analysis</span>
+            <span class="tag">Electromagnetism</span>
+          </div>
+        </article>
+
+        <!-- Project 4: Placeholder for Software / Hardware / DRA Project -->
+        <article class="card card-placeholder">
+          <div class="card-header">
+            <span class="mono-label">Software / Research</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>[Featured Coding or DRA Project Title]</h3>
+          <p>
+            <!-- TODO: Add an ENCMP 100 / ENGG 160 / DRA / personal GitHub project -->
+            Replace this card with your strongest programming, circuit design, or
+            research project—include the problem, method, and a link to the GitHub repo.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">C / MATLAB</span>
+            <span class="tag">Git</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/amitojs1" target="_blank" rel="noopener">Source Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Relevant Coursework Section -->
+    <section id="coursework" class="section container">
+      <div class="section-header-row">
+        <h2 class="section-title">Relevant Coursework</h2>
+        <div class="filter-group" role="tablist" aria-label="Filter coursework by term">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All
+          </button>
+          <button class="filter-btn" data-filter="upcoming" role="tab" aria-selected="false">
+            Winter 2027
+          </button>
+          <button class="filter-btn" data-filter="fall2026" role="tab" aria-selected="false">
+            Fall 2026
+          </button>
+          <button class="filter-btn" data-filter="year1" role="tab" aria-selected="false">
+            Year 1 (2025–26)
+          </button>
+        </div>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+        <!-- Winter 2027 (Upcoming / Enrolled) -->
+        <div class="course-card" data-term="upcoming">
+          <div class="course-top">
+            <span class="course-code">ECE 203</span>
+            <span class="course-badge badge-upcoming">Winter 2027</span>
+          </div>
+          <h3>Electrical Circuits II</h3>
+          <p>Nonlinear circuits, diodes, op-amps, RLC time/frequency/s-plane analysis, and two-port networks.</p>
+        </div>
+
+        <div class="course-card" data-term="upcoming">
+          <div class="course-top">
+            <span class="course-code">ECE 220</span>
+            <span class="course-badge badge-upcoming">Winter 2027</span>
+          </div>
+          <h3>Programming &amp; Numerical Analysis</h3>
+          <p>Programming for electrical engineers, numerical differentiation/integration, root finding, and linear systems.</p>
+        </div>
+
+        <!-- Fall 2026 -->
+        <div class="course-card" data-term="fall2026">
+          <div class="course-top">
+            <span class="course-code">PHYS 244</span>
+            <span class="course-badge">Fall 2026</span>
+          </div>
+          <h3>Classical Mechanics I</h3>
+          <p>Newtonian dynamics, oscillations, non-inertial frames, central forces, and analytical mechanics foundations.</p>
+        </div>
+
+        <div class="course-card" data-term="fall2026">
+          <div class="course-top">
+            <span class="course-code">PHYS 292A</span>
+            <span class="course-badge">Fall 2026</span>
+          </div>
+          <h3>Experimental Physics for Engineers</h3>
+          <p>Hands-on lab instrumentation, experimental notebooks, data acquisition, and statistical error analysis.</p>
+        </div>
+
+        <div class="course-card" data-term="fall2026">
+          <div class="course-top">
+            <span class="course-code">ECE 202</span>
+            <span class="course-badge">Fall 2026</span>
+          </div>
+          <h3>Electrical Circuits I</h3>
+          <p>DC/AC circuit analysis, mesh/nodal methods, Thevenin/Norton equivalents, and first-order transients.</p>
+        </div>
+
+        <div class="course-card" data-term="fall2026">
+          <div class="course-top">
+            <span class="course-code">MATH 209</span>
+            <span class="course-badge">Fall 2026</span>
+          </div>
+          <h3>Calculus for Engineering III</h3>
+          <p>Partial derivatives, multiple integrals in rectangular/cylindrical/spherical coordinates, and vector calculus.</p>
+        </div>
+
+        <div class="course-card" data-term="fall2026">
+          <div class="course-top">
+            <span class="course-code">ENGG 299</span>
+            <span class="course-badge">Fall 2026</span>
+          </div>
+          <h3>Orientation to Cooperative Education</h3>
+          <p>Engineering workplace readiness, technical communication, and co-op professional standards.</p>
+        </div>
+
+        <!-- TODO: Confirm your Fall 2026 Thermodynamics course code (e.g., CH E 243 or PHYS 211) -->
+        <div class="course-card" data-term="fall2026">
+          <div class="course-top">
+            <span class="course-code">THERMO</span>
+            <span class="course-badge">Fall 2026</span>
+          </div>
+          <h3>Engineering Thermodynamics [Confirm Code]</h3>
+          <p>Laws of thermodynamics, energy balances, entropy, and thermodynamic cycles.</p>
+        </div>
+
+        <!-- Year 1 (2025-2026) -->
+        <div class="course-card" data-term="year1">
+          <div class="course-top">
+            <span class="course-code">ENCMP 100</span>
+            <span class="course-badge">Winter 2026</span>
+          </div>
+          <h3>Computer Programming for Engineers</h3>
+          <p>Algorithmic problem solving, structured programming, debugging, and computational modeling.</p>
+        </div>
+
+        <div class="course-card" data-term="year1">
+          <div class="course-top">
+            <span class="course-code">MATH 118</span>
+            <span class="course-badge">Winter 2026</span>
+          </div>
+          <h3>Honors Calculus II</h3>
+          <p>Rigorous integration theory, infinite series, convergence tests, and proof-based analysis.</p>
+        </div>
+
+        <div class="course-card" data-term="year1">
+          <div class="course-top">
+            <span class="course-code">MATH 102</span>
+            <span class="course-badge">Winter 2026</span>
+          </div>
+          <h3>Applied Linear Algebra</h3>
+          <p>Vectors, matrices, linear transformations, eigenvalues/eigenvectors, and orthogonality.</p>
+        </div>
+
+        <div class="course-card" data-term="year1">
+          <div class="course-top">
+            <span class="course-code">ENGG 160</span>
+            <span class="course-badge">Winter 2026</span>
+          </div>
+          <h3>Engineering Design &amp; Communication</h3>
+          <p>Team-based engineering design lifecycle, prototyping, technical reporting, and ethics.</p>
+        </div>
+
+        <div class="course-card" data-term="year1">
+          <div class="course-top">
+            <span class="course-code">ENGG 130</span>
+            <span class="course-badge">Fall 2025</span>
+          </div>
+          <h3>Engineering Mechanics</h3>
+          <p>Statics of particles and rigid bodies, equilibrium, trusses, friction, and moments of inertia.</p>
+        </div>
+
+        <div class="course-card" data-term="year1">
+          <div class="course-top">
+            <span class="course-code">ENGL 199</span>
+            <span class="course-badge">Fall 2025</span>
+          </div>
+          <h3>English for Engineering Students</h3>
+          <p>Technical documentation, analytical writing, and structured communication for engineering audiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Technical Skills</h2>
+      <!-- TODO: Update with exact languages, CAD, and lab instruments you use -->
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Programming &amp; Computation</h3>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">MATLAB</span>
+            <span class="tag">C / C++</span>
+            <span class="tag">HTML / CSS / JS</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">LaTeX</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Physics &amp; Hardware</h3>
+          <div class="tag-list">
+            <span class="tag">Circuit Analysis</span>
+            <span class="tag">Oscilloscopes &amp; Multimeters</span>
+            <span class="tag">Optics &amp; Fiber Optics</span>
+            <span class="tag">Data Acquisition</span>
+            <span class="tag">Error Propagation</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Professional &amp; Leadership</h3>
+          <div class="tag-list">
+            <span class="tag">Technical Documentation</span>
+            <span class="tag">Team Coordination</span>
+            <span class="tag">Public Demonstrations</span>
+            <span class="tag">Conflict Resolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <h2>Get in Touch</h2>
+        <p>
+          I'm actively seeking <strong>Summer 2027 Engineering Co-op</strong>
+          opportunities in applied physics, R&amp;D, hardware/electronics, optics, or
+          scientific software. Feel free to reach out directly.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:amitojs1@ualberta.ca" class="btn btn-primary">
+            amitojs1@ualberta.ca
+          </a>
+          <a href="https://github.com/amitojs1" class="btn btn-secondary" target="_blank" rel="noopener">
+            GitHub (@amitojs1)
+          </a>
+          <!-- TODO: Replace with your LinkedIn URL -->
+          <a href="https://linkedin.com/in/YOUR-LINKEDIN" class="btn btn-secondary" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Amitoj Singh · Built with HTML, CSS &amp; JS · Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
